@@ -3,7 +3,8 @@
 #include <iostream>
 #include <cstdlib>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
-#include "ksenia.h"
+// #include "ksenia.h"  //  lada
+#include "lada.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 int main() {
@@ -12,8 +13,10 @@ int main() {
     do {
         cout << "\n=== Командный проект: сборник расчётов ===\n";
         // === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
-        cout << "1. Площадь круга\n";
+        cout << "1. Площадь круга (вариант lada)\n";
         cout << "2. Длина окружности\n";
+        cout << "3. Площадь треугольника\n";
+        cout << "4. Периметр треугольника\n";
         // === КОНЕЦ БЛОКА МЕНЮ ===
         cout << "0. Выход (MAIN)\n";
         cout << "Выберите пункт: ";
@@ -32,6 +35,20 @@ int main() {
                 cout << "Введите радиус r: ";
                 cin >> r;
                 cout << "Длина окружности = " << circleCircumference(r) << "\n";
+                break;
+            }
+            case 3: {
+                double a, h;
+                cout << "Введите основание a и высоту h: ";
+                cin >> a >> h;
+                cout << "Площадь треугольника = " << triangleArea(a, h) << "\n";
+                break;
+            }
+            case 4: {
+                double a, b, c;
+                cout << "Введите стороны a, b, c: ";
+                cin >> a >> b >> c;
+                cout << "Периметр треугольника = " << trianglePerimeter(a, b, c) << "\n";
                 break;
             }
             // === КОНЕЦ БЛОКА ОБРАБОТКИ ===
