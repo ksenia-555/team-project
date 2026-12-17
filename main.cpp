@@ -3,7 +3,7 @@
 #include <iostream>
 #include <cstdlib>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
-// #include "ksenia.h"  //  lada
+#include "ksenia.h"  //  lada
 #include "lada.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
